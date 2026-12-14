@@ -31,6 +31,9 @@ app.get("/db", async (req, res) => {
     res.status(500).send("Database connection failed");
   }
 });
+app.get("/about", (req, res) => {
+  res.send("This is my DevOps Node.js project");
+});
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
